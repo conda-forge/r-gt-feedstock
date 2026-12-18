@@ -3,7 +3,7 @@
 
 package:
   name: r-gt
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fc1122c2a26d17bcb48394ff05ae5ea7d0dbe796fce8d18e824736db5eb631d3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
